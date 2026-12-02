@@ -1,7 +1,7 @@
 clear all; close all; clc;
 make_path
 
-   stop
+%    stop
 start_date=datestr(now);
 %for new global
 global ifig save_dir save_dir_start
@@ -18,21 +18,21 @@ rflags.use_ideal_beams=0;
 
 %% Beams are by default  at L=0
 % L=1e-2;
-for scan_var=[1.1 1.2 1.3 1.4];
+for scan_var=[0];
     rflags.name_of_the_cain_sim=['ideal_sx_' num2str(scan_var) '_mum_1.6_GeV_ES_0.1_norm_em_1e-05'];
     ifig=1;
     gvar.sigma_cut_at_end=1;
 %     gvar.el_energy=250;
     %% dir for output
-    save_dir_start=[pwd '/out_muons_' rflags.name_of_the_cain_sim 'sigma_cut_' num2str(gvar.sigma_cut_at_end) '/'];mkdir(save_dir_start);
+    save_dir_start=[pwd '/2out_muons_' rflags.name_of_the_cain_sim 'sigma_cut_' num2str(gvar.sigma_cut_at_end) '/'];mkdir(save_dir_start);
     %% Load or create beams
     if rflags.use_ideal_beams==0
 %         rflags.low_energy_gamma_gamma=0;
         rflags.e_gamma=1;%
         L=0
         %         [beam_1,beam_2]=FEL_gamma_gamma;
-                  [beam_1,beam_2]=e_gammas_beams(L);
-        %         [beam_1,beam_2]=compton(L);
+%                   [beam_1,beam_2]=e_gammas_beams(L);
+                 [beam_1,beam_2]=compton(L);
         %         [beam_1,beam_2]=gamma_gamma_beams(L);
         %         [beam_1,beam_2]=e_e_beams(L);
 

@@ -2,7 +2,7 @@ function [beam_1,beam_2]=e_gammas_beams(L);
 % load electron and gamma beam
 global ifig rflags save_dir_start
 
-
+rflags.e_gamma=1;
 
 %  1  2         3     4    5    6    7     8      9        10       11    12 13 14
 %  K GEN NAME Weight T(m) X(m) Y(m) S(m) E(eV) Px(eV/c) Py(eV/c) Ps(eV/c) Sx Sy Ss

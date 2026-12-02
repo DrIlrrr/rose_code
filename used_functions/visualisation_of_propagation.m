@@ -50,7 +50,7 @@ set(gca,'FontSize',16)
 hist(Ecm_tot,20)
 grid on
 xlabel('E cm total')
- suptitle(['bin x ' num2str(nx_bin) ' y ' num2str(ny_bin) ' z ' num2str(nz_bin) ' step ' num2str(qq)])
+ sgtitle(['bin x ' num2str(nx_bin) ' y ' num2str(ny_bin) ' z ' num2str(nz_bin) ' step ' num2str(qq)])
 filename = [save_dir 'EXP_fig_' num2str(ifig)];
 fname = [ filename '.png'];
 print('-dpng', fname);
@@ -159,6 +159,40 @@ zlabel('X')
 filename = [save_dir '4anim_EXP_fig_' num2str(ifig)];
 fname = [ filename '.png'];
 print('-dpng', fname);
+
+
+
+ifig=ifig+1;
+if rflags.PLOTS ==1;
+    figure(ifig)
+else
+    figure('visible','off');
+end
+
+set(gca,'FontSize',12)
+hold on
+scatter3(beam_1l(:,6),beam_1l(:,4),beam_1l(:,5),repmat(10,numel(beam_1l(:,6)),1),beam_1l(:,8),'filled')
+scatter3(beam_2l(:,6),beam_2l(:,4),beam_2l(:,5),repmat(1,numel(beam_2l(:,6)),1),'.k')
+hold off
+colorbar 
+colormap('jet')
+set(gca,'FontSize',12)
+view(120,9)
+xlabel('Y')
+ylabel('Z')
+zlabel('X')
+
+filename = [save_dir '6anim_EXP_fig_' num2str(ifig)];
+fname = [ filename '.png'];
+print('-dpng', fname);
+
+% stop
+
+
+
+
+
+
 % %%
 % figure(500)
 % hold on
