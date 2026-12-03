@@ -113,7 +113,7 @@ parfor niy=1:1:ny_bin%+1
                             Ecm_pair=sqrt(m_1^2+m_2^2+2*beam_1_in_cell(goi1,8)*beam_2_in_cell(goi2,8)-2*(beam_1_in_cell(goi1,9)*beam_2_in_cell(goi2,9)+beam_1_in_cell(goi1,10)*beam_2_in_cell(goi2,10)+beam_1_in_cell(goi1,11)*beam_2_in_cell(goi2,11)));
 
                             if Ecm_pair>211.71e6;
-                                gamma_cm_pair = (beam_1(goi1,8)+beam_2(goi2,8))./Ecm_pair;
+                                gamma_cm_pair = (beam_1_in_cell(goi1,8)+beam_2_in_cell(goi2,8))./Ecm_pair;
 
                                 Ecm_step=[Ecm_step; Ecm_pair];
                                 gamma_cm_step=[gamma_cm_step; gamma_cm_pair];
@@ -127,7 +127,7 @@ parfor niy=1:1:ny_bin%+1
                             Ecm_pair=sqrt(m_1^2+m_2^2+2*beam_1_in_cell(goi1,8)*beam_2_in_cell(goi2,8)-2*(beam_1_in_cell(goi1,9)*beam_2_in_cell(goi2,9)+beam_1_in_cell(goi1,10)*beam_2_in_cell(goi2,10)+beam_1_in_cell(goi1,11)*beam_2_in_cell(goi2,11)));
 
                             if Ecm_pair>0;
-                                gamma_cm_pair = (beam_1(goi1,8)+beam_2(goi2,8))./Ecm_pair;
+                                gamma_cm_pair = (beam_1_in_cell(goi1,8)+beam_2_in_cell(goi2,8))./Ecm_pair;
 
                                 Ecm_step=[Ecm_step; Ecm_pair];
                                 gamma_cm_step=[gamma_cm_step; gamma_cm_pair];
