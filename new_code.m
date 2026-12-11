@@ -1,7 +1,7 @@
 clear all; close all; clc;
 make_path
 
-%    stop
+    % stop
 start_date=datestr(now);
 %for new global
 global ifig save_dir save_dir_start
@@ -31,8 +31,8 @@ for scan_var=[0];
         rflags.e_gamma=1;%
         L=0
         %         [beam_1,beam_2]=FEL_gamma_gamma;
-%                   [beam_1,beam_2]=e_gammas_beams(L);
-                 [beam_1,beam_2]=compton(L);
+        %         [beam_1,beam_2]=e_gammas_beams(L);
+                  [beam_1,beam_2]=compton(L);
         %         [beam_1,beam_2]=gamma_gamma_beams(L);
         %         [beam_1,beam_2]=e_e_beams(L);
 

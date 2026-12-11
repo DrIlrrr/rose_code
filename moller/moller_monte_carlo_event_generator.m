@@ -49,9 +49,13 @@ K_4z=-K_4*cos_theta;
 
 %% beta_cm
 % we put "-" due to Lorenz trasformation mus be P_lab=L(-b)K_cm
-bx_cm=-(Px_1+Px_2)/(sqrt(Px_1^2+Py_1^2+Pz_1^2)+sqrt(Px_2^2+Py_2^2+Pz_2^2));
-by_cm=-(Py_1+Py_2)/(sqrt(Px_1^2+Py_1^2+Pz_1^2)+sqrt(Px_2^2+Py_2^2+Pz_2^2));
-bz_cm=-(Pz_1+Pz_2)/(sqrt(Px_1^2+Py_1^2+Pz_1^2)+sqrt(Px_2^2+Py_2^2+Pz_2^2));
+% bx_cm=-(Px_1+Px_2)/(sqrt(Px_1^2+Py_1^2+Pz_1^2)+sqrt(Px_2^2+Py_2^2+Pz_2^2));
+% by_cm=-(Py_1+Py_2)/(sqrt(Px_1^2+Py_1^2+Pz_1^2)+sqrt(Px_2^2+Py_2^2+Pz_2^2));
+% bz_cm=-(Pz_1+Pz_2)/(sqrt(Px_1^2+Py_1^2+Pz_1^2)+sqrt(Px_2^2+Py_2^2+Pz_2^2));
+
+bx_cm=-(Px_1+Px_2)/(E_1+E_2);
+by_cm=-(Py_1+Py_2)/(E_1+E_2);
+bz_cm=-(Pz_1+Pz_2)/(E_1+E_2);
 
 % b_cm=[bx_cm by_cm bz_cm]
 
