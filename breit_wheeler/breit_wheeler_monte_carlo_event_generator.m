@@ -91,7 +91,10 @@ theta_3=acos(P_3z/sqrt(P_3x^2+P_3y^2+P_3z^2));
 theta_4=acos(P_4z/sqrt(P_4x^2+P_4y^2+P_4z^2));
 
 %% phi in lab frame
-phi_3=atan(P_3y/P_3x);
-phi_4=atan(P_4y/P_4x);
+% phi_3=atan(P_3y/P_3x);
+% phi_4=atan(P_4y/P_4x);
+
+phi_3=atan2(P_3y,P_3x);
+phi_4=atan2(P_4y,P_4x);
 
 
